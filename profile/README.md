@@ -2,12 +2,12 @@
 
 <img width="689" height="349" alt="Screenshot 2026-08-05 at 17 58 48" src="https://github.com/user-attachments/assets/22dfa7a8-51a1-434b-9a14-c0ab45bc0116" />
 
-A modular, open-source platform for sub-MHz NMR — an Arduino-based spectrometer for hyperpolarized NMR systems, NMR relaxation, high-resolution spectroscopy, and coherent control at low magnetic fields, as well as teaching basic principles of magnetic resonance to student beginners.
+NMRduino is a modular, open-source, Arduino-based platform for sub-MHz NMR spectroscopy: It is designed to prioritize simplicity, while also being capable of advanced pulsed NMR experiments.
 
-### Repositories
+### NMRduino Repositories on GitHub
 
-- **[NMRduino](https://github.com/NMRduino/NMRduino)** — hardware (PCB, 3D-printable case) and firmware. Start here for the full introduction, getting-started guide, and license details.
-- **[NMRduino-GUI](https://github.com/NMRduino/NMRduino-GUI)** — desktop control and acquisition software.
+- **[Hardware and Firmware](https://github.com/NMRduino/NMRduino)** — PCB, 3D-printable case, and Arduino files.  Start here for the full introduction, getting-started guide, and license details.
+- **[User Interface](https://github.com/NMRduino/NMRduino-GUI)** — Desktop control and acquisition software.  Compatible operating systems: Windows 11 x64 and Raspberry Pi.
 
 ### External resources
 [NMRduino at Open Source Imaging](https://www.opensourceimaging.org/project/nmrduino/), a directory of FOSS/OSHW magnetic resonance projects </br>
